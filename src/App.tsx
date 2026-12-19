@@ -28,13 +28,13 @@ const NAV: { key: string; label: string; short?: string }[] = [
   { key: 'overview', label: 'Overview' },
   { key: 'board', label: 'Action Item Board' },
   { key: 'tracker', label: 'Proposal Tracker', short: 'Tracker' },
-  { key: 'ltas', label: 'Price agreements', short: 'Agreements' },
-  { key: 'sources', label: 'Alternate sources', short: 'Sources' },
+  { key: 'ltas', label: 'Price Agreements', short: 'Agreements' },
+  { key: 'sources', label: 'Alternate Sources', short: 'Sources' },
   { key: 'analytics', label: 'Analytics' },
   { key: 'config', label: 'Configuration', short: 'Config' },
   { key: 'about', label: 'About' },
 ];
-/** Six labels don't fit a phone's bottom menu, so on phones About is a link at the end of each page and Alternate sources one on Price agreements. */
+/** Six labels don't fit a phone's bottom menu, so on phones About is a link at the end of each page and Alternate Sources one on Price Agreements. */
 const BOTTOM_NAV = NAV.filter((n) => n.key !== 'about' && n.key !== 'sources');
 
 export function App() {

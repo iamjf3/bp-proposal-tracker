@@ -1701,7 +1701,7 @@ tr:hover .row-actions-col .delete-btn, tr:focus-within .row-actions-col .delete-
 .delete-blocked li + li { margin-top: 4px; }
 .delete-blocked b { color: var(--ink); font-weight: 600; }
 
-/* ───────── Price agreements: LTA badge, term and import ───────── */
+/* ───────── Price Agreements: LTA badge, term and import ───────── */
 .lta-badge { display: inline-flex; align-items: center; height: 20px; padding: 0 7px; border-radius: 4px; background: var(--info-soft); color: #1d4a7a; font-size: 11.5px; font-weight: 700; letter-spacing: 0.03em; }
 .lta-badge.is-manual { background: #fff; color: #1d4a7a; box-shadow: inset 0 0 0 1px #9fb7d3; }
 .lta-card-top .lta-badge { margin-left: 8px; }
@@ -1715,7 +1715,7 @@ tr:hover .row-actions-col .delete-btn, tr:focus-within .row-actions-col .delete-
 .sheet-import-table tr.is-bad td:last-child { color: #9d2420; }
 .import-summary .is-bad b { color: var(--bad); }
 
-/* ───────── Alternate sources ───────── */
+/* ───────── Alternate Sources ───────── */
 .source-groups { display: grid; gap: 12px; }
 .source-group { padding: 0; overflow: hidden; }
 .source-group-head { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: #f7f8fa; border-bottom: 1px solid var(--line); }

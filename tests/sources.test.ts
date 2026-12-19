@@ -38,7 +38,7 @@ describe('spreadsheet import', () => {
   it('checks each agreement row like the editor and keeps only good ones', () => {
     const me = { employeeId: 'emp-emily', name: 'Emily' };
     const rows = [
-      ['Price agreements export'],
+      ['Price Agreements export'],
       ['Supplier', 'Part numbers', 'Received', 'Expires', 'Program', 'Owner', 'LTA'],
       ['North Works', 'A-1; A-2', '2026-01-15', '2027-01-14', 'Atlas', '', ''],
       ['', 'B-1', '2026-01-15', '', '', '', ''],

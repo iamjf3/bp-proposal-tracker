@@ -151,9 +151,9 @@ test('a double click on Save updates an LTA once', () => {
   expect(store.agreements).toHaveLength(before);
 });
 
-test('Price agreements filter to LTAs, and a 12-month term locks the LTA toggle on', () => {
+test('Price Agreements filter to LTAs, and a 12-month term locks the LTA toggle on', () => {
   mount(h(Ltas));
-  expect(el('h1').textContent).toBe('Price agreements');
+  expect(el('h1').textContent).toBe('Price Agreements');
   const all = document.querySelectorAll('tbody tr').length;
   const lta = [...document.querySelectorAll<HTMLElement>('.seg button, [role=radio]')].find((b) => b.textContent === 'LTAs')!;
   act(() => lta.click());
@@ -167,9 +167,9 @@ test('Price agreements filter to LTAs, and a 12-month term locks the LTA toggle 
   expect((toggle as HTMLInputElement).disabled).toBe(true);
 });
 
-test('Alternate sources list each part with its suppliers', () => {
+test('Alternate Sources list each part with its suppliers', () => {
   mount(h(Sources));
-  expect(el('h1').textContent).toBe('Alternate sources');
+  expect(el('h1').textContent).toBe('Alternate Sources');
   expect(document.querySelectorAll('.source-group').length).toBeGreaterThan(0);
   expect(document.querySelectorAll('.source-row').length).toBe(store.sources.length);
 });
